@@ -1,0 +1,39 @@
+{
+  "name": "precarium",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local, worktree-owned simulator and emulator sessions for coding agents, with evidence.",
+  "license": "MIT",
+  "author": "yoni",
+  "homepage": "https://github.com/yonibaru/precarium#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yonibaru/precarium.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yonibaru/precarium/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "bin": {
+    "precarium": "bin/precarium.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "lint": "eslint . && prettier --check .",
+    "format": "prettier --write . && eslint --fix ."
+  },
+  "dependencies": {
+    "@expo/fingerprint": "0.22.0",
+    "agent-device": "0.21.36",
+    "simlock": "0.8.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "10.14.0",
+    "globals": "17.13.0",
+    "prettier": "3.9.10"
+  }
+}

@@ -1,0 +1,3 @@
+#!/bin/sh
+# Entry point when precarium is installed as a Claude Code plugin (bin/ is put on PATH).
+exec node "$(dirname "$0")/precarium.mjs" "$@"

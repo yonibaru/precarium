@@ -1,0 +1,14 @@
+{
+  "name": "precarium",
+  "owner": {
+    "name": "yoni"
+  },
+  "plugins": [
+    {
+      "name": "precarium",
+      "source": "./",
+      "description": "Worktree-owned simulator sessions with evidence."
+    }
+  ],
+  "description": "Precarium: worktree-owned simulator sessions with evidence, for coding agents."
+}

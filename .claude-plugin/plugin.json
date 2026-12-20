@@ -1,0 +1,12 @@
+{
+  "name": "precarium",
+  "version": "0.1.0",
+  "description": "Simulator and emulator sessions owned by the git worktree, driven by the agent, with evidence for the developer.",
+  "author": {
+    "name": "yoni"
+  },
+  "license": "MIT",
+  "keywords": ["ios", "android", "simulator", "expo", "react-native", "verification"],
+  "homepage": "https://github.com/yonibaru/precarium",
+  "repository": "https://github.com/yonibaru/precarium"
+}

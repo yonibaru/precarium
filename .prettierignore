@@ -1,0 +1,5 @@
+node_modules/
+.precarium/
+package-lock.json
+# Prose is written by hand; its tables and lists keep the author's layout.
+*.md
